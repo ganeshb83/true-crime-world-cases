@@ -4,3 +4,5 @@ Shared publication source for new case reviews. The canonical articles are serve
 
 - [Mayank Lohar](https://truecrimeworld.co.uk/mayank-lohar-case-review/)
 - [N. Lakshmanan](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/)
+- [The Pangappara case](https://truecrimeworld.co.uk/pangappara-case-review/)
+- [Seethammal](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/)
